@@ -1,0 +1,161 @@
+/* A typographic event poster followed by an unframed photographic archive. */
+.featured-event{padding-top:32px}
+
+.featured-event-grid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:10%;align-items:end;padding-block:64px 66px}
+.hero-copy{min-width:0}
+.featured-event h1{margin-top:28px}
+.hero-venue-type{display:block;margin-bottom:0;}
+.featured-event-name{display:block;}
+.featured-event-details{padding-bottom:4px;min-width:0}
+
+.event-days{display:inline;font-variant-numeric:lining-nums}
+.event-month{display:inline;margin-top:0}
+.featured-event-address{margin-top:28px;color:var(--muted)}
+.application-button{margin-top:30px}
+.application-note{color:var(--muted);margin-top:22px;max-width:34ch}
+.application-email{display:inline-block;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:5px;margin-top:8px}
+.featured-event-footer{display:flex;justify-content:space-between;align-items:end;gap:40px;padding-block:28px 56px;border-top:1px solid var(--line)}
+
+.featured-event-footer .text-link{flex-shrink:0}
+.manifesto-strip{border-block:1px solid var(--line);padding-block:24px}
+.manifesto-strip>div{display:flex;justify-content:space-between;align-items:center;gap:28px;width:calc(100% - var(--gutter)*2);max-width:var(--width);margin-inline:auto}
+
+.events-section{max-width:1280px}
+/* The archive becomes a visual chapter of its own. */
+.archive-feature{background:#070707;padding-block:100px 120px}
+.archive-heading{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:12%;align-items:end;margin-bottom:48px}
+.archive-heading h2{max-width:25ch;margin-top:24px;text-wrap:pretty}
+.archive-venue{display:inline-block;white-space:nowrap}
+.archive-date{color:var(--muted);white-space:nowrap;text-align:right}
+.archive-layout{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:5%;align-items:start}
+.archive-main-photo,.archive-detail-photo{display:block;overflow:hidden;background:#111}
+.archive-main-photo img{aspect-ratio:16/11;object-fit:cover;object-position:center}
+.archive-side{padding-top:100px}
+.archive-detail-photo img{aspect-ratio:4/3;object-fit:cover;object-position:center}
+.archive-side>p{margin-top:30px}
+.archive-count{display:block;color:var(--muted);margin-top:24px}
+.archive-side>.text-link{margin-top:10px}
+/* The association, people and ways to participate. */
+.about-section{padding-block:112px 100px;background:#000}
+.about-section .section-topline{margin-bottom:56px}
+.about-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12%}
+.about-grid h2{max-width:14ch;}
+.about-copy .lead{margin-bottom:32px}
+.about-copy>p:not(.lead){color:var(--muted);margin-bottom:24px}
+.about-copy>.text-link{margin-top:6px}
+.association-image{margin-block:80px}
+.association-image img{aspect-ratio:2.5;object-fit:cover;object-position:center 65%}
+.participate-section{border-top:1px solid var(--line)}
+.participate-label{margin-bottom:48px}
+.participate-content{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12%}
+.participate-content h2{max-width:12ch}
+.participate-content p{margin-bottom:30px}
+.donation-section{border-top:1px solid var(--line);background:#0b0b0b}
+.donation-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12%;align-items:end}
+.donation-grid h2{margin-top:32px}
+.donation-copy>p:first-child{margin-bottom:30px}
+.donation-copy .copy-line+.copy-line{margin-top:14px}
+.donation-status{color:var(--muted);margin-top:22px}
+/* A matching exhibition-style page for the Dornach archive. */
+.event-detail-header{display:flex;justify-content:space-between;align-items:center;gap:32px;padding-block:32px;border-bottom:1px solid var(--line)}
+.back-link{text-decoration:underline;text-underline-offset:5px}
+.event-detail-header .eyebrow{color:var(--muted)}
+.detail-hero{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);column-gap:8%;padding-block:70px 72px;align-items:end}
+.detail-hero>.eyebrow{grid-column:1/-1;margin-bottom:28px}
+
+
+.detail-meta{display:grid;grid-template-columns:1fr 1fr;gap:26px 24px;padding-bottom:4px}
+.detail-meta dt{margin-bottom:8px;color:var(--muted)}
+.detail-meta dd{margin:0}
+.detail-image,.gallery-photo{display:block;position:relative;overflow:hidden;padding:0;background:#0b0b0b;width:100%;text-align:left}
+.detail-image img{aspect-ratio:2.1;object-fit:cover;object-position:center 60%}
+.image-arrow{position:absolute;right:16px;bottom:16px;display:grid;place-items:center;width:44px;height:44px;border:1px solid #777;border-radius:50%;background:#000;color:#fff}
+.gallery-photo .image-arrow,.detail-image .image-arrow{transition:background .2s}
+.gallery-photo:hover .image-arrow,.detail-image:hover .image-arrow{background:#333}
+.detail-intro{display:grid;grid-template-columns:1fr 1fr;gap:12%;padding-block:88px 96px}
+.detail-intro h2{margin-top:24px;}
+.detail-intro p{color:var(--muted);margin-bottom:22px}
+.gallery-heading{display:flex;justify-content:space-between;align-items:end;gap:40px;border-top:1px solid var(--line);padding-block:32px 44px}
+.gallery-heading h2{margin-top:18px}
+.gallery-heading>.small-note{max-width:25ch}
+.festival-gallery{padding-bottom:100px}
+.festival-gallery-grid{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));align-items:start;gap:64px 32px}
+.gallery-light-wide,.gallery-landscape,.gallery-visuals{grid-column:1/-1}
+.gallery-light-pair,.gallery-portrait{grid-column:span 6}
+.gallery-offset{padding-top:80px}
+.gallery-tattoo-session{grid-column:1/span 7;align-self:center}
+.gallery-tattoo-detail{grid-column:9/span 4;align-self:center}
+.gallery-photo img{aspect-ratio:4/3;object-fit:cover}
+.gallery-light-wide img,.gallery-light-pair img{aspect-ratio:16/9;object-fit:contain}
+.gallery-portrait img,.gallery-tattoo-detail img{aspect-ratio:3/4}
+.gallery-landscape img{aspect-ratio:16/10}
+.gallery-visuals img{aspect-ratio:16/9}
+.video-section{padding-bottom:88px}
+.video-heading{display:flex;justify-content:space-between;align-items:baseline;gap:32px;padding-top:32px;margin-bottom:36px;border-top:1px solid var(--line)}
+
+.festival-films{display:grid;grid-template-columns:1fr 1fr;gap:32px}
+.festival-film video{aspect-ratio:16/9;object-fit:contain;background:#070707}
+.archive-film{margin-top:44px;border-block:1px solid var(--line)}
+.archive-film>summary{display:flex;align-items:center;justify-content:space-between;gap:28px;list-style:none;cursor:pointer;min-height:76px;padding-block:22px;}
+.archive-film>summary::-webkit-details-marker{display:none}
+.archive-film>summary::after{content:'+';}
+.archive-film[open]>summary::after{content:'−'}
+.video-shell{display:grid;place-items:center;position:relative;aspect-ratio:16/9;background:linear-gradient(#0008,#0008),url('tipioase-night-800.jpg') center/cover}
+.video-play{display:inline-flex;align-items:center;gap:14px;min-height:54px;padding:14px 24px;max-width:calc(100% - 40px);text-align:left;border:1px solid #888;border-radius:999px;background:#111;}
+.video-play:hover{background:#222;border-color:#fff}
+.video-shell iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.video-privacy{color:var(--muted);padding-block:22px 28px}
+.event-next{border-top:1px solid var(--line);padding-block:80px}
+.event-next>.page-width{display:flex;justify-content:space-between;align-items:end;gap:40px}
+
+@media(min-width:2200px){:root{--width:1920px}.featured-event-grid{padding-block:96px}.featured-event-footer{padding-bottom:72px}.site-header{min-height:124px}}
+@media(max-width:1100px){
+  .featured-event-grid{gap:7%;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr)}
+
+  .archive-heading{grid-template-columns:1fr;gap:28px}.archive-date{text-align:left}
+  .archive-side{padding-top:56px}
+  .about-grid,.participate-content,.donation-grid,.detail-intro{gap:8%}
+  .detail-hero{grid-template-columns:1fr;gap:36px}.detail-hero>.eyebrow{margin-bottom:0}.detail-meta{grid-template-columns:repeat(4,minmax(0,1fr));gap:24px}
+}
+@media(max-width:760px){
+  .featured-event{padding-top:25px}
+  .featured-event-grid{grid-template-columns:1fr;gap:32px;padding-block:38px 40px;align-items:start}
+  .featured-event h1{margin-top:20px}.hero-venue-type{margin-bottom:0}
+  .featured-event-details{padding:0}.featured-event-date{display:flex;align-items:baseline;flex-wrap:wrap;gap:.4em}.event-month{margin:0}
+  .featured-event-address{margin-top:18px}.application-button{margin-top:22px}.application-note{margin-top:18px;max-width:none}
+  .featured-event-footer{display:block;padding-block:26px 36px}.featured-event-footer .text-link{margin-top:20px}
+  .manifesto-strip{padding-block:22px}.manifesto-strip>div{display:grid;grid-template-columns:1fr 1fr;gap:16px}.strip-motto{grid-column:1/-1;grid-row:1;}.strip-message:last-child{text-align:right}
+  .archive-feature{padding-block:72px}.archive-heading{margin-bottom:32px;gap:22px}.archive-heading h2{margin-top:20px}.archive-date{white-space:nowrap}
+  .archive-layout{grid-template-columns:1fr;gap:36px}.archive-main-photo img{aspect-ratio:4/3}.archive-side{padding-top:0;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);column-gap:24px;align-items:start}.archive-detail-photo{grid-row:1/span 3}.archive-detail-photo img{aspect-ratio:3/4}.archive-side>p{margin:0}.archive-count{margin-top:18px}.archive-side>.text-link{margin-top:8px;justify-self:start}
+  .about-section{padding-block:72px}.about-section .section-topline{margin-bottom:34px}.about-grid,.participate-content,.donation-grid{grid-template-columns:1fr;gap:32px}.about-grid h2{max-width:none}.about-copy .lead{margin-bottom:28px}
+  .association-image{margin-block:48px}.association-image img{aspect-ratio:4/3;object-position:center}
+  .participate-label{margin-bottom:32px}.participate-content h2{max-width:12ch}
+  .donation-grid h2{margin-top:24px}
+  .event-detail-header{gap:24px;padding-block:26px}.event-detail-header .eyebrow{text-align:right;max-width:14ch}
+  .detail-hero{padding-block:44px;gap:28px}.detail-meta{grid-template-columns:1fr 1fr;gap:22px}
+  .detail-image img{aspect-ratio:4/3}.detail-intro{grid-template-columns:1fr;gap:30px;padding-block:56px}.detail-intro h2{margin-top:20px}
+  .gallery-heading{display:block;padding-block:28px 32px}.gallery-heading>.small-note{margin-top:18px;max-width:none}.festival-gallery{padding-bottom:64px}
+  .festival-gallery-grid{grid-template-columns:1fr;gap:28px}.festival-gallery-grid>figure{grid-column:1}.gallery-offset{padding-top:0}.gallery-portrait img,.gallery-tattoo-detail img{aspect-ratio:4/5}.gallery-landscape img{aspect-ratio:4/3}
+  .image-arrow{right:12px;bottom:12px;width:42px;height:42px}.video-section{padding-bottom:56px}.video-heading{display:block;padding-top:26px;margin-bottom:28px}.video-heading>.eyebrow{margin-top:16px}
+  .festival-films{grid-template-columns:1fr;gap:28px}.archive-film{margin-top:28px}.archive-film>summary{gap:20px}.video-play{padding:12px 18px}
+  .event-next{padding-block:56px}.event-next>.page-width{display:block}.event-next .text-link{margin-top:26px}
+}
+
+/* The opener has its own bounded frame; event information stays beside it. */
+.featured-event-grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:8%;align-items:start;padding-block:40px 48px}
+.featured-event-details{margin-top:26px}
+.featured-event-address{margin-top:18px}
+.application-button{margin-top:22px}
+.application-note{margin-top:18px}
+.hero-film{min-width:0}
+.hero-film-heading{margin-bottom:18px}
+.hero-film video{width:100%;aspect-ratio:16/9;object-fit:contain;background:#070707}
+@media(max-width:760px){
+  .featured-event-grid{grid-template-columns:1fr;gap:28px;padding-block:28px 36px}
+  .hero-film{order:-1}
+  .hero-film-heading{margin-bottom:12px}
+  .hero-film video{max-height:220px}
+  .featured-event h1{margin-top:14px}
+  .featured-event-details{margin-top:20px}
+  .featured-event-address{margin-top:14px}
+}
